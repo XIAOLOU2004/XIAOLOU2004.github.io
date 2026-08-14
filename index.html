@@ -1,48 +1,60 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>XIAOLOU2004 | 个人主页</title>
+    <title>XIAOLOU2004 | About</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: "Segoe UI", system-ui, sans-serif;
+            font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
         }
         body {
-            background-color: #f6f8fa;
-            color: #24292f;
-            max-width: 720px;
+            background-color: #f8f9fa;
+            color: #212529;
+            max-width: 760px;
             margin: 0 auto;
-            padding: 60px 24px;
+            padding: 40px 24px;
             line-height: 1.7;
         }
-        .header {
-            margin-bottom: 40px;
-            border-bottom: 1px solid #d1d9e0;
-            padding-bottom: 20px;
+        /* 顶部导航栏 */
+        nav {
+            padding-bottom: 24px;
+            border-bottom: 1px solid #dee2e6;
+            margin-bottom: 36px;
         }
-        h1 {
-            font-size: 32px;
-            margin-bottom: 8px;
+        .nav-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 16px;
         }
-        .subtitle {
-            color: #57606a;
-            font-size: 18px;
+        .nav-links a {
+            margin-right: 22px;
+            font-size: 16px;
+            color: #495057;
+            text-decoration: none;
+        }
+        .nav-links a.active {
+            color: #0969da;
+            font-weight: 500;
+            border-bottom: 2px solid #0969da;
+        }
+        .nav-links a:hover {
+            color: #0969da;
         }
         section {
             margin: 32px 0;
         }
         h2 {
-            font-size: 20px;
-            margin-bottom: 12px;
-            color: #1f2328;
+            font-size: 22px;
+            margin-bottom: 14px;
+            color: #111827;
         }
         p, li {
             font-size: 16px;
-            color: #373e47;
+            color: #343a40;
         }
         ul {
             padding-left: 22px;
@@ -54,51 +66,49 @@
         a:hover {
             text-decoration: underline;
         }
-        .footer {
-            margin-top: 60px;
+        footer {
+            margin-top: 70px;
             padding-top: 20px;
-            border-top: 1px solid #d1d9e0;
-            color: #656d76;
+            border-top: 1px solid #dee2e6;
             font-size: 14px;
+            color: #6c757d;
         }
     </style>
 </head>
 <body>
-    <div class="header">
-        <h1>小楼 XIAOLOU2004</h1>
-        <p class="subtitle">数学 | 编程爱好者 | 持续学习中</p>
-    </div>
+    <nav>
+        <div class="nav-title">XIAOLOU2004</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">About</a>
+            <a href="publications.html">Publications</a>
+            <a href="projects.html">Projects</a>
+            <a href="awards.html">Awards</a>
+            <a href="cv.html">CV</a>
+        </div>
+    </nav>
 
     <section>
-        <h2>👋 关于我</h2>
-        <p>热爱数学理论、程序开发，关注机器学习、计算生物学方向。
-        乐于整理学习笔记，分享代码与研究心得。</p>
+        <h2>About Me</h2>
+        <p>I am interested in theoretical mathematics and programming. My research interests include machine learning and computational biology. I enjoy organizing study notes and sharing source code & research experience.</p>
     </section>
 
     <section>
-        <h2>🛠 技能方向</h2>
+        <h2>Skills</h2>
         <ul>
-            <li>编程语言：Python、Java、R</li>
-            <li>工具：Git、Linux、LaTeX</li>
-            <li>方向：统计学习、序列算法、生物信息建模</li>
+            <li>Programming: Python, Java, R</li>
+            <li>Tools: Git, Linux, LaTeX</li>
+            <li>Research Directions: Statistical Learning, Sequence Algorithms, Computational Biological Modeling</li>
         </ul>
     </section>
 
     <section>
-        <h2>📂 项目链接</h2>
-        <ul>
-            <li><a href="https://github.com/XIAOLOU2004" target="_blank">Github 主页</a></li>
-        </ul>
+        <h2>Contact</h2>
+        <p>You can reach me via GitHub message.</p>
+        <p>Github: <a href="https://github.com/XIAOLOU2004" target="_blank">github.com/XIAOLOU2004</a></p>
     </section>
 
-    <section>
-        <h2>📬 联系方式</h2>
-        <p>可通过 Github 私信联系我。</p>
-    </section>
-
-    <div class="footer">
-        <p>© 2026 XIAOLOU2004 | Powered by GitHub Pages</p>
-    </div>
+    <footer>
+        &copy; 2026 XIAOLOU2004 | Powered by GitHub Pages
+    </footer>
 </body>
 </html>
-
