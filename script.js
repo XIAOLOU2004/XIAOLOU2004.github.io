@@ -1,40 +1,9 @@
 "use strict";
 
 const root = document.documentElement;
-const palette = document.querySelector("#palette");
 const copyButton = document.querySelector("#copy");
 const feedback = document.querySelector("#feedback");
 
-function readPreference(key) {
-  try {
-    return localStorage.getItem(key);
-  } catch {
-    return null;
-  }
-}
-
-function savePreference(key, value) {
-  try {
-    localStorage.setItem(key, value);
-  } catch {
-    // Preferences still work for this visit when storage is disabled.
-  }
-}
-
-function setPalette(value) {
-  palette.value = value === "violet" ? "violet" : "lake";
-  root.dataset.palette = palette.value;
-  document.querySelector('meta[name="theme-color"]').content =
-    getComputedStyle(root).getPropertyValue("--bar").trim();
-}
-
-palette.addEventListener("change", () => {
-  setPalette(palette.value);
-  savePreference("palette", palette.value);
-});
-
-setPalette(readPreference("palette"));
-document.querySelector(".preferences").hidden = false;
 document.querySelector("#year").textContent = new Date().getFullYear();
 
 // Keep the address selectable even if the clipboard permission is unavailable.

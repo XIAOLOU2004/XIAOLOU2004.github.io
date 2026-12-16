@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-palette="lake">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,8 +8,8 @@
   <title>Xiao Lou | Australian National University</title>
   <link rel="canonical" href="https://xiaolou2004.github.io/">
   <link rel="icon" href="profile.jpg">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="script.js?v=2" defer></script>
 </head>
 <body id="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -24,22 +24,14 @@
           </g>
           <circle cx="18" cy="18" r="2.5" fill="currentColor"/>
         </svg>
-        Xiao Lou
+        <span>Xiao Lou</span>
       </a>
       <nav aria-label="Main">
         <a href="#home" aria-current="location">Home</a>
         <a href="#education">Education</a>
         <a href="#research">Research</a>
+        <a href="#awards">Awards</a>
       </nav>
-      <div class="preferences" hidden>
-        <label class="palette">
-          <select id="palette" aria-label="Color palette">
-            <option value="lake">West Lake</option>
-            <option value="violet">Purple &amp; Gold</option>
-          </select>
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
-        </label>
-      </div>
     </div>
   </header>
 
@@ -222,6 +214,37 @@
             <p>How should we allocate water as soil conditions change and future rainfall remains uncertain?</p>
           </article>
         </div>
+      </section>
+
+      <section id="awards" aria-labelledby="award-title">
+        <h2 id="award-title"><span class="number" aria-hidden="true">04</span>Awards</h2>
+        <dl class="awards">
+          <div>
+            <dt>Third Prize, National Finals</dt>
+            <dd><a href="https://www.cmathc.org.cn/jianjie/">17th Chinese Mathematics Competitions for College Students (CMC)</a></dd>
+          </div>
+          <div>
+            <dt>First Prize</dt>
+            <dd><a href="https://www.apmcm.org/">Asia and Pacific Mathematical Contest in Modeling (APMCM)</a></dd>
+          </div>
+        </dl>
+        <details>
+          <summary>Additional Awards</summary>
+          <dl class="awards">
+            <div>
+              <dt>Provincial First Prize</dt>
+              <dd><a href="https://www.mcm.edu.cn/index_en.html">Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM)</a></dd>
+            </div>
+            <div>
+              <dt>Provincial First Prize (twice)</dt>
+              <dd>National College Student Statistical Modeling Competition</dd>
+            </div>
+            <div>
+              <dt>National Third Prize</dt>
+              <dd>National College Student Market Survey and Analysis Competition</dd>
+            </div>
+          </dl>
+        </details>
       </section>
 
       <!-- Add the matching nav link and remove hidden when projects are ready to publish. -->
